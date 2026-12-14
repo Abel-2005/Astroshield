@@ -1,0 +1,21 @@
+dataset_path: data/raw/nearest-earth-objects(1910-2024).csv
+spark:
+  master: local[*]
+  driver_memory: 4g
+  shuffle_partitions: 8
+seed: 42
+train_ratio: 0.8
+classification:
+  logistic_max_iter: 30
+  tree_max_depth: 6
+  forest_trees: 30
+  forest_max_depth: 6
+regression:
+  linear_max_iter: 50
+  forest_trees: 30
+  forest_max_depth: 8
+clustering:
+  k: 3
+  max_iter: 50
+parquet_compression: snappy
+output_dir: outputs

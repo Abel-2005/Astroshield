@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+data/raw/*.csv
+data/processed/*
+data/parquet/*
+outputs/**
+!outputs/**/.gitkeep
+!data/**/.gitkeep
+.kombai/
